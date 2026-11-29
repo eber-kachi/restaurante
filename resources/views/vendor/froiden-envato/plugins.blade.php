@@ -18,7 +18,7 @@
             <div class="flex-grow border-t border-gray-300"></div>
         </div>
         <p class="text-center text-xs text-gray-500 mt-3">
-            Explore additional modules to extend your Tabletrack functionality
+            Explore additional modules to extend your Gastro Cloud functionality
         </p>
     </div>
 
@@ -49,7 +49,7 @@
                             </div>
 
                             <!-- Content -->
-                            <h3 class="text-base font-bold text-gray-900 text-center mb-1">{{ str_replace('for Tabletrack', '', $module['product_name']) }}</h3>
+                            <h3 class="text-base font-bold text-gray-900 text-center mb-1">{{ str_replace('for Gastro Cloud', '', $module['product_name']) }}</h3>
 
                             <!-- Version and Sales -->
                             <div class="flex items-center gap-2 mb-2">

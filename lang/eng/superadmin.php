@@ -44,7 +44,7 @@ return [
     'desktopAppRequired' => 'Desktop Application Required',
     'desktopAppRequiredDescription' => 'The desktop application is required for direct printing functionality. Users must download and install the desktop app to enable thermal printer support.',
     'desktopAppDemo' => 'Desktop App Demo',
-    'desktopAppDemoDescription' => 'Watch how the TableTrack desktop application works',
+    'desktopAppDemoDescription' => 'Watch how the Gastro Cloud desktop application works',
     'desktopAppDemoLink' => 'https://www.youtube.com/watch?v=KKla4E_e_tY',
     'desktopAppDemoLinkText' => 'Watch Demo on YouTube',
 ];

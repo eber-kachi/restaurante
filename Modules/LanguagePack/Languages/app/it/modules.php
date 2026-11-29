@@ -1147,7 +1147,7 @@ return [
     'systemDetails' => 'Dettagli del sistema',
     'updateTitle' => 'Aggiornamento alla nuova versione',
     'updateDatabase' => 'Aggiorna database',
-    'fileReplaceAlert' => 'Per aggiornare il tabletrack alla nuova versione di controllo della versione per le istruzioni.',
+    'fileReplaceAlert' => 'Per aggiornare il Gastro Cloud alla nuova versione di controllo della versione per le istruzioni.',
     'updateDatabaseButton' => 'Fare clic per aggiornare il database',
     'newUpdate' => 'Nuovo aggiornamento disponibile',
     'updateNow' => 'Aggiorna ora',

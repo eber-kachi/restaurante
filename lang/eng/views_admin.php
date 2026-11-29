@@ -20,10 +20,10 @@ return [
         'copy_failed' => 'Failed to copy. Please select and copy manually.',
     ],
     'desktop_app' => [
-        'app_alt' => 'TableTrack Desktop App',
-        'title' => 'TableTrack Desktop Application',
-        'subtitle' => 'Download the official TableTrack desktop app for enhanced functionality',
-        'watch_intro' => 'Watch how the TableTrack desktop application works',
+        'app_alt' => 'Gastro Cloud Desktop App',
+        'title' => 'Gastro Cloud Desktop Application',
+        'subtitle' => 'Download the official Gastro Cloud desktop app for enhanced functionality',
+        'watch_intro' => 'Watch how the Gastro Cloud desktop application works',
         'watch_demo' => 'Watch Demo on YouTube',
     ],
     'payment_settings' => [

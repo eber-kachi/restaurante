@@ -41,7 +41,7 @@ return [
   'desktopAppRequired' => 'Applicazione desktop richiesta',
   'desktopAppRequiredDescription' => 'L\'applicazione desktop è richiesta per la funzionalità di stampa diretta. Gli utenti devono scaricare e installare l\'app desktop per abilitare il supporto della stampante termica.',
   'desktopAppDemo' => 'Demo di app desktop',
-  'desktopAppDemoDescription' => 'Guarda come funziona l\'applicazione desktop tabletrack',
+  'desktopAppDemoDescription' => 'Guarda come funziona l\'applicazione desktop Gastro Cloud',
   'desktopAppDemoLink' => 'https://www.youtube.com/watch?v=kkla4e_e_ty',
   'desktopAppDemoLinkText' => 'Guarda la demo su YouTube',
 ];

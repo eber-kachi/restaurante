@@ -20,10 +20,10 @@ return [
         'copy_failed' => 'No se pudo copiar. Selecciona el texto y cópialo manualmente.',
     ],
     'desktop_app' => [
-        'app_alt' => 'Aplicación de escritorio de TableTrack',
-        'title' => 'Aplicación de escritorio de TableTrack',
-        'subtitle' => 'Descarga la aplicación de escritorio oficial de TableTrack para tener más funciones',
-        'watch_intro' => 'Mira cómo funciona la aplicación de escritorio de TableTrack',
+        'app_alt' => 'Aplicación de escritorio de Gastro Cloud',
+        'title' => 'Aplicación de escritorio de Gastro Cloud',
+        'subtitle' => 'Descarga la aplicación de escritorio oficial de Gastro Cloud para tener más funciones',
+        'watch_intro' => 'Mira cómo funciona la aplicación de escritorio de Gastro Cloud',
         'watch_demo' => 'Ver demo en YouTube',
     ],
     'payment_settings' => [

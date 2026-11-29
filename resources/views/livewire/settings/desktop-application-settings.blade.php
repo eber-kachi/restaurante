@@ -27,7 +27,7 @@
                         </div>
                     </div>
 
-                    <!-- TableTrack Desktop App Preview -->
+                    <!-- Gastro Cloud Desktop App Preview -->
                     @if(($windows_file_path === \App\Models\DesktopApplication::WINDOWS_FILE_PATH) && ($mac_file_path === \App\Models\DesktopApplication::MAC_FILE_PATH))
                     <div class="mb-6 p-4 border border-gray-200 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-800">
                         <div class="flex items-center justify-center">
