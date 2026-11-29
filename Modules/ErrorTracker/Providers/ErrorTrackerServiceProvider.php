@@ -19,17 +19,28 @@ class ErrorTrackerServiceProvider extends ServiceProvider
 
     protected string $nameLower = 'errortracker';
 
+    /**
+     * Ruta dentro del módulo, calculada desde este archivo.
+     *
+     * No usar module_path() aquí: dentro de register() pide el repositorio de módulos, que a su vez
+     * necesita el servicio "cache" antes de que Laravel lo registre ("Target class [cache] does not exist").
+     */
+    protected function modulePath(string $path = ''): string
+    {
+        return dirname(__DIR__) . ($path !== '' ? DIRECTORY_SEPARATOR . $path : '');
+    }
+
     public function register(): void
     {
-        $this->mergeConfigFrom(module_path($this->name, 'Config/config.php'), $this->nameLower);
+        $this->mergeConfigFrom($this->modulePath('Config/config.php'), $this->nameLower);
 
         $this->app->singleton(ErrorTracker::class);
     }
 
     public function boot(): void
     {
-        $this->loadMigrationsFrom(module_path($this->name, 'Database/Migrations'));
-        $this->loadViewsFrom(module_path($this->name, 'Resources/views'), $this->nameLower);
+        $this->loadMigrationsFrom($this->modulePath('Database/Migrations'));
+        $this->loadViewsFrom($this->modulePath('Resources/views'), $this->nameLower);
 
         $this->registerRoutes();
         $this->registerCommands();
@@ -68,7 +79,7 @@ class ErrorTrackerServiceProvider extends ServiceProvider
             return;
         }
 
-        Route::middleware('web')->group(module_path($this->name, 'Routes/web.php'));
+        Route::middleware('web')->group($this->modulePath('Routes/web.php'));
     }
 
     protected function registerCommands(): void
