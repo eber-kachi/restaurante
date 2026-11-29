@@ -11,9 +11,12 @@ return [
     'enabled' => env('ERROR_TRACKER_ENABLED', true),
 
     /*
-    | Only these APP_ENV values activate the tracker (production only by default).
+    | Only these APP_ENV values activate the tracker.
+    | This app ships with APP_ENV=codecanyon in production (changing it breaks the e-mail settings
+    | stored in the database, see .env.example), so "codecanyon" must be included.
+    | "local", "demo" and "development" stay excluded on purpose.
     */
-    'environments' => array_filter(array_map('trim', explode(',', env('ERROR_TRACKER_ENVIRONMENTS', 'production,prod')))),
+    'environments' => array_filter(array_map('trim', explode(',', env('ERROR_TRACKER_ENVIRONMENTS', 'production,prod,codecanyon')))),
 
     /*
     |--------------------------------------------------------------------------
